@@ -1,6 +1,16 @@
 {
   "owner": "HCL-TECH-SOFTWARE",
   "repo": "appscan-sast-action",
-  "version": "",
-  "url": "https://github.com/HCL-TECH-SOFTWARE/appscan-sast-action"
+  "version": "v1.1.5",
+  "commit_sha": "fc26dcede84446e000c66f18203d82e1e112286c",
+  "url": "https://github.com/HCL-TECH-SOFTWARE/appscan-sast-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "node_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/HCL-TECH-SOFTWARE/appscan-sast-action/v1.1.5/sha256-8f74d22279126bdcb3c1865f272be3d2eb8617fb26df8adf15bb54ddbe2323fa.tar.gz",
+    "sha256": "8f74d22279126bdcb3c1865f272be3d2eb8617fb26df8adf15bb54ddbe2323fa",
+    "size_bytes": 1628218
+  }
 }
