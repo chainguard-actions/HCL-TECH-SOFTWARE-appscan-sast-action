@@ -17,6 +17,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.1.2 | [`v1.1.2`](https://github.com/chainguard-actions/HCL-TECH-SOFTWARE-appscan-sast-action/tree/v1.1.2) | [`7c2cba5`](https://github.com/HCL-TECH-SOFTWARE/appscan-sast-action/commit/7c2cba597e540097b149f42281247844a0af1a04) | [`HARDENING.md`](https://github.com/chainguard-actions/HCL-TECH-SOFTWARE-appscan-sast-action/blob/v1.1.2/HARDENING.md) |
 | v1.1.3 | [`v1.1.3`](https://github.com/chainguard-actions/HCL-TECH-SOFTWARE-appscan-sast-action/tree/v1.1.3) | [`0af6fca`](https://github.com/HCL-TECH-SOFTWARE/appscan-sast-action/commit/0af6fcac3804a56746dfb7ecf3d4d9427c0f6712) | [`HARDENING.md`](https://github.com/chainguard-actions/HCL-TECH-SOFTWARE-appscan-sast-action/blob/v1.1.3/HARDENING.md) |
 | v1.1.4 | [`v1.1.4`](https://github.com/chainguard-actions/HCL-TECH-SOFTWARE-appscan-sast-action/tree/v1.1.4) | [`da4d2f6`](https://github.com/HCL-TECH-SOFTWARE/appscan-sast-action/commit/da4d2f6742f2495e20cc99f247fa3dcf73e88119) | [`HARDENING.md`](https://github.com/chainguard-actions/HCL-TECH-SOFTWARE-appscan-sast-action/blob/v1.1.4/HARDENING.md) |
+| v1.1.5 | [`v1.1.5`](https://github.com/chainguard-actions/HCL-TECH-SOFTWARE-appscan-sast-action/tree/v1.1.5) | [`fc26dce`](https://github.com/HCL-TECH-SOFTWARE/appscan-sast-action/commit/fc26dcede84446e000c66f18203d82e1e112286c) | [`HARDENING.md`](https://github.com/chainguard-actions/HCL-TECH-SOFTWARE-appscan-sast-action/blob/v1.1.5/HARDENING.md) |
 
 ## Privacy
 
